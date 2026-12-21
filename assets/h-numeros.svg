@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="64" viewBox="0 0 1200 64" role="img" aria-label="dados reais do GitHub">
+<style>
+  .m{font:500 16px ui-monospace,'SFMono-Regular','Cascadia Code',Consolas,'Liberation Mono',monospace;fill:#f2f5fb}
+  .p{fill:#2e6dff}
+  .k{font:500 13px ui-monospace,'SFMono-Regular','Cascadia Code',Consolas,'Liberation Mono',monospace;fill:#7d889d}
+  .type{animation:type 1.21s steps(27) .2s both}
+  .cur{transform:translateX(259.2px);animation:move 1.21s steps(27) .2s both,blink 1.1s steps(1) 1.41s infinite}
+  .bar{transform-box:fill-box;transform-origin:left;animation:grow 1.4s cubic-bezier(.16,1,.3,1) .1s both}
+  .fade{animation:in .8s cubic-bezier(.16,1,.3,1) 1.31s both}
+  @keyframes type{from{clip-path:inset(0 100% 0 0)}to{clip-path:inset(0 0 0 0)}}
+  @keyframes move{from{transform:translateX(0)}}
+  @keyframes blink{50%{opacity:0}}
+  @keyframes grow{from{transform:scaleX(0)}}
+  @keyframes in{from{opacity:0}}
+  @media (prefers-reduced-motion:reduce){*{animation-duration:.01s!important;animation-delay:0s!important;animation-iteration-count:1!important}}
+</style>
+<rect width="1200" height="64" rx="14" fill="#05070b"/>
+<rect x=".5" y=".5" width="1199" height="63" rx="13.5" fill="none" stroke="#1c2230"/>
+<rect class="bar" x="18" y="61" width="1164" height="2" rx="1" fill="#2e6dff"/>
+<text class="m" x="28" y="38"><tspan class="p">❯</tspan></text>
+<text class="m type" x="50" y="38">gh api users/VictorMaciel10</text>
+<rect class="cur" x="52" y="25" width="9" height="17" fill="#2e6dff"/>
+<text class="k fade" x="1172" y="38" text-anchor="end">c0de5e7 · dados reais do GitHub</text>
+</svg>
